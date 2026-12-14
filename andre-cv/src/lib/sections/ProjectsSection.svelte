@@ -43,10 +43,10 @@
 					Complex products,<br> <span class="brand-gradient-text">clear experiences.</span>
 				</h2>
 				<p data-projects-reveal class="max-w-md text-lg leading-relaxed text-[var(--color-text-secondary)]">
-					Explore product design case studies across enterprise SaaS, telecom and education platforms. Each project shows the UX decisions, accessibility considerations and engineering constraints behind the finished experience.
+					Explore product design and front-end development case studies across enterprise SaaS, telecom and education platforms, highlighting UX, accessibility and implementation contributions.
 				</p>
 				<div class="flex flex-wrap gap-2" aria-label="Selected areas of expertise">
-					{#each ['Product Design', 'Accessible UX', 'UX Engineering'] as tag}
+					{#each ['Product Design', 'Accessible UX', 'Front-End Development'] as tag}
 						<span class="rounded-full border border-soft bg-surface px-3 py-2 text-xs font-semibold text-secondary">{tag}</span>
 					{/each}
 				</div>

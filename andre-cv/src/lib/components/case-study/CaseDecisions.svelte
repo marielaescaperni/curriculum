@@ -6,9 +6,9 @@
 
 <section id="decisions" class="case-shell case-section-space scroll-mt-4 pt-0">
 	<div class="mb-8 max-w-4xl">
-		<p class="text-pink-500 text-xs font-bold uppercase tracking-[0.14em]">Product design decisions</p>
+		<p class="text-pink-500 text-xs font-bold uppercase tracking-[0.14em]">{project.frontEndFocused ? 'Implementation decisions' : 'Product design decisions'}</p>
 		<h2 class="font-display mt-3 text-4xl font-bold tracking-[-0.035em] sm:text-5xl">
-			Designing with clear purpose
+			{project.frontEndFocused ? 'Building with clear purpose' : 'Designing with clear purpose'}
 		</h2>
 	</div>
 
