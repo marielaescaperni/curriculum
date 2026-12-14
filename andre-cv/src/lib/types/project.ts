@@ -58,6 +58,7 @@ export type Project = {
 	period: string;
 	description: string;
 	projectNote?: string;
+	frontEndFocused?: boolean;
 	tags: string[];
 	proof?: ProjectProof;
 	thumbnail?: string;

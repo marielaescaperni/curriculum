@@ -4,22 +4,22 @@ export const experience = [
 		role: 'UX/UI Engineer',
 		period: 'Aug 2024 — Aug 2026',
 		description:
-			'Led end-to-end product design and UX engineering for SaaS products, working across product requirements, user flows, accessibility, behavioral analytics, implementation and design QA alongside product and engineering.',
+			'Developed production front-end interfaces for SaaS products, with a primary focus on Phreeli’s implementation and accessibility, while contributing to UX/UI and collaborating with product and engineering.',
 		cvBullets: [
-			'Led end-to-end product design for SaaS products including Phreeli, partnering with product and engineering from requirements and user flows through implementation and design QA.',
-			'Designed accessible Phreeli purchase and support flows aligned with A11y and WCAG requirements, including NVDA screen-reader support, keyboard navigation, focus states, ARIA, semantic structure, and contrast; validated accessibility with a client-side QA specialist with visual impairment.',
-			'Designed AI-powered back-office support and funneling experiences that routed customer contacts to the appropriate business areas, making automated interactions clear and approachable for users.',
-			'Used A/B testing, heatmaps, Hotjar, and PostHog to identify friction and iterate on information architecture, navigation, and conversion-critical flows.',
-			'Integrated Figma Make, Cursor, Gemini, and Claude into wireframing, documentation, prototyping, and design-to-code workflows while building production interfaces with SvelteKit, TypeScript, and Tailwind CSS.'
+			'Focused primarily on front-end implementation for Phreeli’s customer-facing telecom platform using SvelteKit, TypeScript, and Tailwind CSS, collaborating with product and engineering on UX/UI.',
+			'Implemented accessible Phreeli purchase and support flows aligned with A11y and WCAG requirements, including NVDA screen-reader support, keyboard navigation, focus states, ARIA, semantic structure, and contrast; validated accessibility with a client-side QA specialist with visual impairment.',
+			'Contributed to the UX/UI of AI-powered back-office support and funneling experiences that routed customer contacts to the appropriate business areas, making automated interactions clear and approachable for users.',
+			'Used A/B testing, heatmaps, Hotjar, and PostHog to identify friction and support UX/UI and front-end iterations on navigation and conversion-critical flows.',
+			'Used Figma Make, Cursor, Gemini, and Claude in collaboration, documentation, prototyping, and design-to-code workflows. Designed user flows and interfaces for Lot Vault.'
 		],
 		projects: [
 			{
 				name: 'Phreeli',
-				role: 'Product Design · UX Engineering',
+				role: 'Front-End Development · UX/UI Collaboration',
 				period: '2025 — 2026',
 				url: 'https://www.phreeli.com/',
 				description:
-					'Designed and shipped accessible customer-facing telecom experiences from product requirements through production implementation.'
+					'Implemented and shipped accessible telecom interfaces, contributing to UX/UI in collaboration with product and engineering.'
 			},
 			{
 				name: 'Lot Vault — Cecilian Partners',
@@ -104,4 +104,21 @@ export const experience = [
 			'Improved UI consistency and usability while implementing features and maintaining existing front-end code.'
 		]
 	}
+];
+
+
+// Include project-based work in the CV without changing the employment timeline.
+export const cvExperience = [
+	{
+		company: 'Vocal Transformation',
+		role: 'Front-End Developer',
+		period: '2026',
+		description:
+			'Developed and maintained the existing SvelteKit website, implementing responsive interfaces, CMS integrations, and marketing and contact forms.',
+		cvBullets: [
+			'Built and maintained responsive SvelteKit interfaces with TypeScript and Tailwind CSS.',
+			'Integrated Strapi, Klaviyo and contact forms; implemented workshop navigation and editable content.'
+		]
+	},
+	...experience
 ];

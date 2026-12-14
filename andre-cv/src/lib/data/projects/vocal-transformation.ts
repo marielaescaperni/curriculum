@@ -3,29 +3,30 @@ import type { Project } from '$lib/types/project';
 export const vocalTransformation: Project = {
 	slug: 'vocal-transformation',
 	title: 'Vocal Transformation',
-	headline: 'Improving a content-driven learning website through UX engineering and production-ready improvements.',
-	subtitle: 'Web Development · UX Engineering',
+	headline: 'Developing and maintaining a live learning website through front-end implementation.',
+	subtitle: 'Front-End Development',
 	period: '2026',
+	frontEndFocused: true,
 	description:
-		'Improved a live education and mentorship website across workshop discovery, content management, sign-up flows and contact experiences.',
-	tags: ['SvelteKit', 'UX Engineering', 'CMS', 'Klaviyo', 'Web Accessibility'],
+		'Implemented and maintained front-end features for a live education and mentorship website, including workshop navigation, CMS content, signup and contact integrations.',
+	tags: ['Front-End Development', 'SvelteKit', 'Strapi', 'Klaviyo', 'Web Accessibility'],
 	thumbnail: '/projects/vocal-transformation/preview.webp',
 	heroMedia: '/projects/vocal-transformation/vt-home.webp',
 	meta: {
-		role: 'Web Developer · UX Engineering',
+		role: 'Front-End Developer',
 		company: 'Vocal Transformation',
 		period: '2026',
-		capabilities: ['SvelteKit', 'Content Management', 'UX Engineering', 'Marketing Integrations']
+		capabilities: ['Front-End Development', 'SvelteKit', 'Content Management', 'Marketing Integrations']
 	},
 	context:
 		'Vocal Transformation offers workshops, courses and mentorship through a content-driven website. Its team needed to maintain pages, edit workshop information and manage sign-up experiences without relying on developer intervention for every content change.',
 	challenge:
-		'Improve the reliability and usability of key journeys while making workshop information manageable and keeping the existing visual language consistent.',
+		'Implement reliable website features and make workshop information editable while preserving the existing visual design.',
 	designGoal:
 		'Make the website easier to maintain for the team and clearer to navigate for prospective students.',
 	ownership: [
 		'Front-end implementation',
-		'Responsive interface refinements',
+		'Responsive interface implementation',
 		'CMS integration',
 		'Form and email integration',
 		'Quality assurance'
@@ -36,27 +37,27 @@ export const vocalTransformation: Project = {
 		'Existing content and the visual identity needed to remain intact.'
 	],
 	evidence: [
-		'Reviewed workshop links and adjusted navigation so informational links led to the workshop details while booking actions went to checkout.',
+		'Implemented workshop link behavior so informational links led to the workshop details while booking actions went to checkout.',
 		'Connected mentorship registration to the dedicated Klaviyo list.',
 		'Resolved contact-form email delivery and improved content-editing controls.'
 	],
 	decisions: [
 		{
-			title: 'Separate exploring a workshop from booking it',
+			title: 'Implement workshop navigation and booking links',
 			description:
 				'Updated workshop navigation so More Info opened the workshop page while the booking action continued to checkout.',
 			rationale:
 				'Visitors should be able to understand an offer before deciding to purchase.'
 		},
 		{
-			title: 'Give editors control over workshop details',
+			title: 'Implement CMS-editable workshop details',
 			description:
 				'Made the contact section editable on a per-workshop basis, including its content and call to action.',
 			rationale:
 				'Individual workshops have different communication needs, and routine changes should not require code changes.'
 		},
 		{
-			title: 'Keep sign-up and support flows reliable',
+			title: 'Integrate sign-up and support workflows',
 			description:
 				'Connected mentorship submissions to Klaviyo and corrected contact-form email delivery.',
 			rationale:
@@ -81,20 +82,20 @@ export const vocalTransformation: Project = {
 		'Improved reliability of mentorship signup and contact workflows.'
 	],
 	reflection: [
-		'Explore how clearer course discovery and checkout journeys could support future online-store improvements.'
+		'Explore implementation options for future course discovery and checkout improvements.'
 	],
 	seo: {
 		title: 'Vocal Transformation Website Case Study | Mariela Escalante',
 		description:
-			'UX engineering and SvelteKit development for Vocal Transformation, including workshops, content management and marketing integrations.'
+			'Front-end development with SvelteKit for Vocal Transformation, including workshop features, content management and marketing integrations.'
 	},
 	details: {
 		overview:
-			'Web experience improvements for Vocal Transformation workshops and mentorship.',
+			'Front-end development for the Vocal Transformation website, following its established design.',
 		challenge:
-			'Improve core visitor journeys and give editors greater control over content without changing the existing website architecture.',
+			'Implement updates to visitor-facing functionality and give editors greater control over content within the existing website architecture.',
 		process: [
-			'Reviewed and clarified workshop link behavior.',
+			'Implemented the required workshop link behavior.',
 			'Implemented CMS-editable contact information and CTAs for individual workshops.',
 			'Connected mentorship registrations to Klaviyo.',
 			'Fixed the website contact form email delivery and refined media presentation.'

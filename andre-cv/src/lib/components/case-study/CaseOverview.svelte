@@ -40,7 +40,7 @@
 			<p class="case-copy">{project.challenge}</p>
 			{#if project.designGoal}
 				<div class="brand-gradient-soft mt-7 rounded-[1.75rem] border border-black/8 p-6 sm:p-8">
-					<p class="text-sm font-bold uppercase tracking-[0.12em] text-pink-600">Design goal</p>
+					<p class="text-sm font-bold uppercase tracking-[0.12em] text-pink-600">{project.frontEndFocused ? 'Implementation goal' : 'Design goal'}</p>
 					<p class="mt-3 font-display text-2xl font-bold tracking-[-0.02em] sm:text-3xl">
 						{project.designGoal}
 					</p>

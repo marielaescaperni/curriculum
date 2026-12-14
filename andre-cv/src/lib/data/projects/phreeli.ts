@@ -3,12 +3,13 @@ import type { Project } from '$lib/types/project';
 export const phreeli: Project = {
 	slug: 'phreeli',
 	title: 'Phreeli',
-	headline: 'Designing and shipping accessible telecom experiences from product requirements to production.',
-	subtitle: 'Product Design · UX Engineering · CX Dev',
+	headline: 'Building and shipping accessible telecom experiences through front-end development.',
+	subtitle: 'Front-End Development · UX/UI Collaboration · CX Dev',
 	period: '2025 — 2026',
+	frontEndFocused: true,
 	description:
-		'Designed and implemented accessible customer-facing telecom experiences while working across product requirements, UX, front-end delivery and design QA.',
-	tags: ['Product Design', 'Accessibility', 'UX Engineering', 'SaaS', 'Design QA'],
+		'Focused primarily on front-end development for accessible customer-facing telecom experiences, while contributing to UX/UI in collaboration with product and engineering.',
+	tags: ['Front-End Development', 'Accessibility', 'UX/UI Collaboration', 'SvelteKit', 'Design QA'],
 	proof: {
 		value: 'WCAG + NVDA',
 		label: 'Accessibility validation'
@@ -16,23 +17,23 @@ export const phreeli: Project = {
 	thumbnail: '/projects/phreeli/preview.webp',
 	heroMedia: '/projects/phreeli/phreeli-1.png',
 	meta: {
-		role: 'Product Design · UX Engineering',
+		role: 'Front-End Development · UX/UI Collaboration',
 		company: 'CX Dev',
 		product: 'Phreeli',
 		period: '2025 — 2026',
-		capabilities: ['Product Design', 'Accessibility', 'UX Engineering', 'SaaS', 'Design QA']
+		capabilities: ['Front-End Development', 'Accessibility', 'UX/UI Collaboration', 'SaaS', 'Design QA']
 	},
 	context:
 		'Phreeli is a telecommunications product with customer-facing purchase, account and support experiences that needed to remain clear, responsive and accessible across complex telecom workflows.',
 	challenge:
-		'Translate telecom requirements and complex account flows into experiences that felt simple and trustworthy while meeting accessibility requirements and remaining realistic to implement.',
+		'Implement complex telecom account and purchase flows as clear, responsive, accessible interfaces while supporting UX/UI refinements.',
 	designGoal:
-		'Make complex telecom journeys feel clear and trustworthy while building accessibility into the product from design through implementation.',
+		'Deliver accessible, responsive telecom interfaces in production, working with UX/UI collaborators to maintain clear and trustworthy interactions.',
 	ownership: [
-		'Product requirements and user flows',
-		'UX/UI design',
-		'Accessibility patterns',
-		'Front-end implementation',
+		'Front-end development and implementation (primary focus)',
+		'Responsive UI and reusable components',
+		'Accessibility implementation',
+		'UX/UI collaboration and feedback',
 		'Design QA'
 	],
 	constraints: [
@@ -49,14 +50,14 @@ export const phreeli: Project = {
 		{
 			title: 'Treat accessibility as a delivery requirement',
 			description:
-				'Accessibility patterns were designed and implemented as part of the core purchase and support experiences rather than added at the end.',
+				'Implemented accessibility patterns as part of the core purchase and support experiences rather than adding them at the end.',
 			rationale:
 				'Keeping accessibility inside the product workflow made design QA and implementation more consistent across states and interactions.'
 		},
 		{
 			title: 'Bridge product decisions and implementation',
 			description:
-				'Design and front-end work were handled closely so responsive behavior, interaction states and reusable patterns stayed aligned.',
+				'Collaborated on UX/UI and translated design requirements into responsive behavior, interaction states and reusable front-end patterns.',
 			rationale:
 				'This reduced the gap between intended UX behavior and the experience ultimately shipped.'
 		},
@@ -71,9 +72,9 @@ export const phreeli: Project = {
 	solution: {
 		title: 'Accessible experiences, carried through to production',
 		description:
-			'The work connected product design, accessibility and front-end implementation so interaction details, responsive behavior and accessibility requirements remained aligned through delivery.',
+			'The primary contribution was production front-end development, integrating accessibility and collaborating on UX/UI to keep responsive behavior and interaction details aligned through delivery.',
 		highlights: [
-			'Purchase, account and support experiences designed around complex telecom requirements.',
+			'Purchase, account and support interfaces implemented around complex telecom requirements.',
 			'Accessibility patterns implemented with keyboard, focus, ARIA, semantic and contrast considerations.',
 			'Production UI built with SvelteKit, TypeScript and Tailwind CSS.'
 		],
@@ -94,16 +95,16 @@ export const phreeli: Project = {
 	seo: {
 		title: 'Phreeli Case Study | Mariela Escalante',
 		description:
-			'Product design, accessibility and UX engineering for customer-facing telecom experiences at Phreeli.'
+			'Front-end development, accessibility implementation and UX/UI collaboration for customer-facing telecom experiences at Phreeli.'
 	},
 	details: {
 		overview:
-			'Product design and UX engineering for accessible customer-facing telecommunications experiences.',
+			'Front-end development for accessible customer-facing telecommunications experiences, with UX/UI collaboration.',
 		challenge:
-			'Translate complex telecom requirements into clear, responsive and accessible experiences that could be shipped to production.',
+			'Implement clear, responsive and accessible production interfaces for complex telecom requirements.',
 		process: [
-			'Defined and refined product requirements and user flows with product and engineering.',
-			'Designed accessible purchase and support experiences.',
+			'Collaborated with product and engineering on requirements, user flows and UX/UI refinements.',
+			'Implemented accessible purchase and support experiences.',
 			'Implemented responsive UI with SvelteKit, TypeScript and Tailwind CSS.',
 			'Validated accessibility with NVDA, keyboard navigation, focus states, ARIA, semantic structure and contrast.',
 			'Used Hotjar, PostHog, A/B testing and heatmaps to identify friction and inform iterations.'

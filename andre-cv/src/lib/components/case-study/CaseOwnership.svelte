@@ -7,7 +7,7 @@
 <section class="case-shell case-section-space pt-0">
 	<div class="grid gap-12 lg:grid-cols-2">
 		<div>
-			<h2 class="case-heading">What I Owned</h2>
+			<h2 class="case-heading">{project.frontEndFocused ? 'My contributions' : 'What I Owned'}</h2>
 			<div class="mt-6 divide-y divide-black/10 border-y border-black/10">
 				{#each project.ownership as item, index}
 					<div class="flex gap-4 py-4">

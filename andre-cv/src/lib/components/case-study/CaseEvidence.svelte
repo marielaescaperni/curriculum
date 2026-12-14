@@ -9,7 +9,9 @@
 		<div>
 			<h2 class="case-heading">Evidence & Artifacts</h2>
 			<p class="text-secondary mt-4 max-w-sm leading-7">
-				The design direction was informed by documented research, workflow analysis, collaboration with engineering and validation.
+				{project.frontEndFocused
+					? 'Implementation details and evidence from the delivery process.'
+					: 'The design direction was informed by documented research, workflow analysis, collaboration with engineering and validation.'}
 			</p>
 		</div>
 
@@ -29,7 +31,7 @@
 					<div class="surface-panel overflow-hidden p-3 sm:p-4">
 						<img
 							src={image}
-							alt={`${project.title} research or workflow artifact ${index + 1}`}
+							alt={`${project.title} ${project.frontEndFocused ? 'implementation' : 'research or workflow'} artifact ${index + 1}`}
 							loading="lazy"
 							decoding="async"
 							class="w-full rounded-[1.35rem] object-cover"

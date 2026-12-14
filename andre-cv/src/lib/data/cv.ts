@@ -1,5 +1,5 @@
 import { profile } from './profile';
-import { experience } from './experience';
+import { cvExperience } from './experience';
 import { capabilities } from './capabilities';
 import { education } from './education';
 import { awards } from './awards';
@@ -71,7 +71,7 @@ export const cvCompetencyGroups = [
 // One source of truth for the web CV and downloadable PDF.
 export const cvData = {
 	profile,
-	experience,
+	experience: cvExperience,
 	capabilities,
 	education,
 	awards,
